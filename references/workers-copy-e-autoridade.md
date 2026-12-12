@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver estruturar a proposta de valor e narrativa de uma landing page profissional, otimizar a primeira dobra, traduzir jargao tecnico para linguagem do cliente, construir bloco de FAQ contra objecoes, destacar credenciais/registros de classe ou validar autenticidade de depoimentos e logos de autoridade.
 
-Escopo exclusivo: clareza da primeira dobra (quem e, para quem e, qual problema resolve e proximo passo em 5 segundos), traducao de jargao tecnico sem perda de precisao, estrutura de oferta e FAQ de objecoes, distribuicao coerente de CTAs, exibicao legivel de credenciais/registros profissionais (CRM, OAB, CRP, CREA, CAU, etc.), autenticidade de depoimentos e casos/resultados (estritamente quando permitidos pelo conselho da profissao), e nitidez de selos/logos de formacao ou midia. Vicios gerais de texto de IA e i18n ficam em `references/workers-ux-writing-e-i18n.md`; restricoes legais de conselhos de classe ficam em `references/workers-etica-profissional-e-conselhos.md`; fluxos de WhatsApp/formulario ficam em `references/workers-conversao-e-leads.md`; galeria de projetos fica em `references/workers-portfolio-e-vitrine.md`; SEO/schemas ficam em `references/workers-seo.md`.
+**Redirecionamentos criticos:** microcopy/i18n -> `workers-ux-writing-e-i18n.md`; restricoes de conselhos -> `workers-etica-profissional-e-conselhos.md`; copy avulsa -> `escrever-e-vender`.
 
 ## 1. Regras Tecnicas de Posicionamento, Autoridade e Prova Social
 

@@ -1,11 +1,15 @@
 .DS_Store
+Thumbs.db
+Desktop.ini
 __pycache__/
 *.py[cod]
 .venv/
+venv/
 .vscode/
 .idea/
 dist/
 build/
 tmp/
-.env*
+.env
+.env.*
 *.zip

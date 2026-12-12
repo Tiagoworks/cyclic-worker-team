@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver atualizar dependencias, lockfiles, runtimes, containers, CI/CD, SDKs mobile ou versoes de APIs/modelos fixadas em codigo para a versao estavel mais recente.
 
-Escopo exclusivo: atualizacao de versoes, compatibilidade de ecossistema e migracao de breaking changes. Bugs funcionais nao causados por upgrade ficam em `references/workers-debug.md`; auditoria de vulnerabilidades fica em `references/workers-seguranca.md`; conformidade juridica/lojas fica em `references/workers-termos-e-privacidade.md`.
+**Redirecionamentos criticos:** bugs nao causados por upgrade -> `workers-debug.md`; vulnerabilidades/hardening -> `workers-seguranca.md`.
 
 ## 1. Escopo Obrigatorio de Itens Versionados
 

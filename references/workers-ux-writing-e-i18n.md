@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver extrair textos hardcoded para catalogos i18n, padronizar UX Writing sem vicios nem vazamentos de IA, traduzir o produto para idiomas escolhidos pelo usuario, corrigir pluralizacao ICU/CLDR, formatar datas/numeros/moedas via `Intl`, suportar RTL/bidi ou testar expansao de texto traduzido.
 
-Escopo exclusivo: arquitetura de catalogos e chaves i18n, extracao de strings hardcoded, UX Writing funcional, bloqueio de vicios e vazamentos de IA, traducao multi-idioma fiel ao contexto, pluralizacao ICU/CLDR, formatacao via `Intl`, suporte direcional RTL/bidi, pseudo-localizacao, expansao de texto e acessibilidade textual (`lang`, `aria-label`, atributos traduziveis). Bugs funcionais nao ligados a texto/locale ficam em `references/workers-debug.md`; layout e reflow responsivo ficam em `references/workers-responsividade-total.md`; fluidez de animacoes e loaders fica em `references/workers-animacoes-e-microinteracoes.md`; vulnerabilidades gerais ficam em `references/workers-seguranca.md`; conformidade juridica e textos legais ficam em `references/workers-termos-e-privacidade.md`; atualizacao de pacotes fica em `references/workers-atualizacao-versoes.md`.
+**Redirecionamentos criticos:** revisao editorial PT-BR avulsa -> `anti-escrita-de-ia-ptbr`; layout responsivo -> `workers-responsividade-total.md`; textos legais -> `workers-termos-e-privacidade.md`.
 
 ## 1. Regras Tecnicas de UX Writing e Internacionalizacao
 

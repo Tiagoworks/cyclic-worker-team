@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver tornar um app ou site responsivo em qualquer proporcao de janela, eliminar quebras de layout mobile/desktop/ultrawide/4K/8K ou validar reflow, safe areas, teclado virtual e zoom 200%.
 
-Escopo exclusivo: proporcao continua, escala fluida, Grid intrinseco, Container Queries, ergonomia de toque/leitura e validacao em matriz de viewports. Bugs funcionais nao ligados a layout ficam em `references/workers-debug.md`; vulnerabilidades ficam em `references/workers-seguranca.md`; conformidade juridica fica em `references/workers-termos-e-privacidade.md`; atualizacao de pacotes fica em `references/workers-atualizacao-versoes.md`.
+**Redirecionamentos criticos:** WCAG/teclado -> `workers-acessibilidade.md`; empacotamento PWA/mobile/desktop -> `workers-ports-e-plataformas.md`; bugs fora de layout -> `workers-debug.md`.
 
 ## 1. Regras Tecnicas de Responsividade Intrinseca
 

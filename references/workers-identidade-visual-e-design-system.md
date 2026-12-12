@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver criar, unificar ou auditar a identidade visual de um app ou site, definindo tokens de cor (light/dark mode), escala tipografica e carregamento de fontes, logo em SVG, kit completo de favicons/icones e componentes base do design system.
 
-Escopo exclusivo: arquitetura de design tokens (cores semanticas, tipografia, espacamento, raios, elevacao), temas light/dark sem flash de tema, carregamento otimizado de fontes sem CLS/FOIT, criacao ou padronizacao de logo vetorial e favicons/manifest, sistema unico de iconografia e padronizacao de primitives de UI. Contraste/acessibilidade detalhada fica em `references/workers-acessibilidade.md`; responsividade pura fica em `references/workers-responsividade-total.md`; animacoes ficam em `references/workers-animacoes-e-microinteracoes.md`; nitidez de logos de terceiros/autoridade fica em `references/workers-copy-e-autoridade.md`; `og:image`/metadados ficam em `references/workers-seo.md`; refatoracao estrutural de codigo fica em `references/workers-arquitetura-e-refatoracao.md`.
+**Redirecionamentos criticos:** contraste/WCAG -> `workers-acessibilidade.md`; animacoes -> `workers-animacoes-e-microinteracoes.md`; `og:image`/metadados -> `workers-seo.md`.
 
 ## 1. Regras Tecnicas de Identidade Visual, Design System e Branding
 

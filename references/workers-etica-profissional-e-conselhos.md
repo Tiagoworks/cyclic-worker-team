@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver criar, revisar ou auditar landing pages e sites de profissionais liberais ou clinicas/escritorios sujeitos a conselhos de classe (CFM/CRM, OAB, CFP/CRP, CRO, CREA, CAU, CRN, CREF ou equivalentes), garantindo conformidade publicitaria nas dobras, copy, depoimentos, imagens e rodape.
 
-Escopo exclusivo: identificacao obrigatoria do profissional/responsavel tecnico, bloqueio de promessas de resultado e sensacionalismo, regras especificas por conselho para precos/descontos, depoimentos/elogios, especialidades e imagens "antes e depois", e avisos obrigatorios em pagina. Estrategia persuasiva de copy e prova social fica em `references/workers-copy-e-autoridade.md`; implementacao tecnica da galeria/slider fica em `references/workers-portfolio-e-vitrine.md`; privacidade/LGPD/termos ficam em `references/workers-termos-e-privacidade.md`; fluxo de WhatsApp/leads fica em `references/workers-conversao-e-leads.md`.
+**Redirecionamentos criticos:** copy persuasiva -> `workers-copy-e-autoridade.md`; galeria/comparador -> `workers-portfolio-e-vitrine.md`; privacidade/LGPD -> `workers-termos-e-privacidade.md`.
 
 ## 1. Regras Tecnicas de Conformidade Publicitaria por Conselho
 

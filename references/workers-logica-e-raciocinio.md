@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver criar logica nova do zero ou auditar, debater e corrigir falhas de raciocinio, regras de negocio, condicionais, calculos e decisoes em codigo existente, exigindo teste de mesa com valores reais e prova explicita em `arquivo:linha` (ou `regra:<id>` antes de o codigo existir).
 
-Escopo exclusivo: vistoria de modo/escopo (app atual especifico/total ou desenvolvimento do zero), mapeamento de pontos de decisao, debate estruturado entre Diabos Criticos e Programadores, sentenca do Juiz, implementacao pura e verificacao por teste de mesa. Bugs gerais de infraestrutura/crash ficam em `references/workers-debug.md`; fluxos ponta a ponta/cascata ficam em `references/workers-fluxos-e-integridade.md`; seguranca/Rules ficam em `references/workers-backend.md`; refatoracao estrutural fica em `references/workers-arquitetura-e-refatoracao.md`.
+**Redirecionamentos criticos:** crashes/bugs de infra -> `workers-debug.md`; estados em cascata -> `workers-fluxos-e-integridade.md`; seguranca/Rules -> `workers-backend.md`.
 
 ## 1. Regras Tecnicas de Raciocinio Logico e Prova no Codigo
 

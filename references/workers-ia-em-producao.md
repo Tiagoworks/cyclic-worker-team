@@ -1,6 +1,8 @@
 # Referencia: IA Aplicada em Producao, Evals, Guardrails e Custos
 
-Execute este fluxo sempre que a tarefa envolver estruturar, corrigir ou auditar recursos de IA generativa em producao (prompts versionados, saidas estruturadas, evals automatizados, guardrails contra prompt injection e vazamento, RAG com citacao e chunking, streaming cancelavel, fallback entre modelos/provedores, cache semantico e governanca de custos/quotas de tokens). Herda integralmente as Secoes 2, 3, 4 e 5 de `SKILL.md`. Escopo exclusivo da camada de IA aplicada: APIs, auth e banco gerais ficam em `references/workers-backend.md`; vulnerabilidades web gerais (XSS/CSRF/CSP/headers) ficam em `references/workers-seguranca.md`; privacidade juridica e LGPD ficam em `references/workers-termos-e-privacidade.md`.
+Execute este fluxo sempre que a tarefa envolver estruturar, corrigir ou auditar recursos de IA generativa em producao (prompts versionados, saidas estruturadas, evals automatizados, guardrails contra prompt injection e vazamento, RAG com citacao e chunking, streaming cancelavel, fallback entre modelos/provedores, cache semantico e governanca de custos/quotas de tokens).
+
+**Redirecionamentos criticos:** APIs/banco gerais -> `workers-backend.md`; hardening web -> `workers-seguranca.md`; LGPD/termos -> `workers-termos-e-privacidade.md`.
 
 ## 1. Regras Tecnicas de IA em Producao
 

@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver otimizar fluidez de animacoes (`>= 58fps`), implementar transicoes nativas de tela/modal/menu, padronizar feedback tatil, estruturar estados de carregamento (thresholds, skeletons, spinners e paginacao automatica), consolidar codigo de movimento (DRY) ou garantir acessibilidade sob `prefers-reduced-motion`.
 
-Escopo exclusivo: movimento compositor-only, camadas GPU sob demanda, `@starting-style`, View Transitions API, resposta imediata de controles, thresholds de carregamento, paginacao progressiva, unificacao de tokens/keyframes e `prefers-reduced-motion`. Bugs funcionais nao ligados a movimento/transicao ficam em `references/workers-debug.md`; layout e reflow responsivo ficam em `references/workers-responsividade-total.md`; vulnerabilidades ficam em `references/workers-seguranca.md`; conformidade juridica fica em `references/workers-termos-e-privacidade.md`; atualizacao de pacotes fica em `references/workers-atualizacao-versoes.md`.
+**Redirecionamentos criticos:** layout/reflow responsivo -> `workers-responsividade-total.md`; acessibilidade WCAG -> `workers-acessibilidade.md`; bugs fora de movimento -> `workers-debug.md`.
 
 ## 1. Regras Tecnicas de Movimento, Transicoes e Carregamento
 

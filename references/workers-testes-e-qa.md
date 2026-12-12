@@ -1,6 +1,8 @@
 # Referencia: Testes Automatizados, Contratos e QA
 
-Execute este fluxo sempre que a tarefa envolver estruturar, expandir, corrigir ou auditar suites de testes automatizados e QA (unitario, integracao, contrato, E2E, regressao visual, carga e mutacao) para garantir confianca real de entrega sem flakiness nem testes cosmeticos. Esta referencia herda integralmente as Secoes 2, 3, 4 e 5 de `SKILL.md` (escala adaptativa, pipeline de snapshots, contrapesos anti-vicio de IA e estados globais de parada), definindo apenas os deltas tecnicos deste dominio; bugs pontuais de codigo ficam em `references/workers-debug.md` e auditoria de vulnerabilidades fica em `references/workers-seguranca.md`.
+Execute este fluxo sempre que a tarefa envolver estruturar, expandir, corrigir ou auditar suites de testes automatizados e QA (unitario, integracao, contrato, E2E, regressao visual, carga e mutacao) para garantir confianca real de entrega sem flakiness nem testes cosmeticos.
+
+**Redirecionamentos criticos:** bugs pontuais abertos -> `workers-debug.md`; auditoria de vulnerabilidades -> `workers-seguranca.md`.
 
 ## 1. Regras Tecnicas de Testes e QA
 

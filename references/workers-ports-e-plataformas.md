@@ -1,6 +1,8 @@
 # Referencia: Ports Multi-Plataforma, Empacotamento e Lojas
 
-Execute este fluxo sempre que a tarefa envolver portar, empacotar, adaptar ou auditar uma aplicacao para multiplos alvos de distribuicao: Web para PWA instalavel, mobile iOS/Android (Capacitor, React Native ou Flutter), desktop Windows/macOS/Linux (Electron ou Tauri), extensao de navegador Manifest V3 (MV3), CLI/empacotamento multiplataforma e requisitos tecnicos de publicacao na App Store, Google Play e Chrome Web Store. Esta referencia herda integralmente a montagem e escala adaptativa (Secao 2), o pipeline de snapshots, ondas e rollback (Secao 3), o controle de qualidade e contrapesos anti-vicio de IA (Secao 4) e a regra de parada global (Secao 5) de `SKILL.md`. Escopo exclusivo: manifestos, empacotamento, bridges nativas, permissoes, offline, ciclo de vida, atualizacao assinada e prontidao tecnica de lojas; layout fluido web, breakpoints e safe areas visuais ficam em `references/workers-responsividade-total.md`; textos legais, LGPD/GDPR e redacao de politicas de privacidade ficam em `references/workers-termos-e-privacidade.md`.
+Execute este fluxo sempre que a tarefa envolver portar, empacotar, adaptar ou auditar uma aplicacao para multiplos alvos de distribuicao: Web para PWA instalavel, mobile iOS/Android (Capacitor, React Native ou Flutter), desktop Windows/macOS/Linux (Electron ou Tauri), extensao de navegador Manifest V3 (MV3), CLI/empacotamento multiplataforma e requisitos tecnicos de publicacao na App Store, Google Play e Chrome Web Store.
+
+**Redirecionamentos criticos:** layout fluido web e safe areas -> `workers-responsividade-total.md`; textos legais/LGPD -> `workers-termos-e-privacidade.md`.
 
 ## 1. Regras Tecnicas de Ports e Plataformas
 

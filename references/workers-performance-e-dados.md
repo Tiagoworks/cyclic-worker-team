@@ -1,6 +1,8 @@
 # Referencia: Performance, Banco de Dados, Filas e Custos
 
-Execute este fluxo sempre que a tarefa envolver diagnostico e otimizacao de queries lentas, eliminacao de N+1, modelagem e criacao segura de indices, connection pooling, paginacao por cursor, cache e CDN, filas assincronas, DLQ, webhooks idempotentes e corte mensuravel de custos de banco e cloud (leituras, gravacoes, compute e egress). Esta referencia herda integralmente as Secoes 2, 3, 4 e 5 de `SKILL.md` (Objetivo Refinado, contratos de papel, escala adaptativa, pipeline de snapshots, atalhos, rollbacks, contrapesos anti-vicio de IA e criterios globais de conclusao). Escopo exclusivo: desempenho de dados, assincronia e eficiencia de custos; contratos de API, AuthN/AuthZ e Security Rules/RLS ficam em `references/workers-backend.md`; pipelines CI/CD, feature flags, tracing distribuido, backups e rollback de deploy ficam em `references/workers-devops-e-observabilidade.md`.
+Execute este fluxo sempre que a tarefa envolver diagnostico e otimizacao de queries lentas, eliminacao de N+1, modelagem e criacao segura de indices, connection pooling, paginacao por cursor, cache e CDN, filas assincronas, DLQ, webhooks idempotentes e corte mensuravel de custos de banco e cloud (leituras, gravacoes, compute e egress).
+
+**Redirecionamentos criticos:** contratos de API/auth/RLS -> `workers-backend.md`; CI/CD, tracing e backups -> `workers-devops-e-observabilidade.md`.
 
 ## 1. Regras Tecnicas de Performance, Dados e Filas
 

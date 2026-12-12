@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver garantir indexacao e rastreamento limpo por buscadores, corrigir SSR/prerender para conteudo visivel no HTML inicial, padronizar `<title>`, `meta description`, canonicals, `robots.txt`, sitemap XML, redirecionamentos sem cadeias, dados estruturados (JSON-LD), `hreflang`, SEO local (NAP, Google Meu Negocio, `LocalBusiness`) ou previews de compartilhamento social (Open Graph e Twitter Cards).
 
-Escopo exclusivo: rastreabilidade e indexacao (`robots.txt`, `meta robots`, `X-Robots-Tag`, status HTTP, canonicals, sitemaps), redirecionamentos 301/308 sem cadeias, renderizacao inicial (SSR/SSG/prerender), metadados dinamicos por rota (`<title>`, `meta description`, OG/Twitter), dados estruturados JSON-LD alinhados ao conteudo visivel, SEO local por regime (online, area de atendimento SAB, presencial unico ou multi-unidade), `hreflang` multi-idioma, links internos, URLs limpas e otimizacao tecnica de indexacao/Core Web Vitals ligados a SEO. Traducao de strings e `en-XA` ficam em `references/workers-ux-writing-e-i18n.md`; acessibilidade e semantica de teclado ficam em `references/workers-acessibilidade.md`; responsividade pura fica em `references/workers-responsividade-total.md`; animacoes ficam em `references/workers-animacoes-e-microinteracoes.md`; seguranca geral fica em `references/workers-seguranca.md`; bugs gerais ficam em `references/workers-debug.md`.
+**Redirecionamentos criticos:** i18n/traducao -> `workers-ux-writing-e-i18n.md`; acessibilidade -> `workers-acessibilidade.md`; galerias/vitrine -> `workers-portfolio-e-vitrine.md`.
 
 ## 1. Regras Tecnicas de SEO, SEO Local e Compartilhamento
 

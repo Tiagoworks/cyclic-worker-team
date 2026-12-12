@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver otimizar funis de contato, agendamento (Calendly/Cal.com/agenda propria), botoes de WhatsApp com mensagem pre-preenchida, formularios de lead, rastreamento de UTMs, envio resiliente com fallback ou protecao anti-spam sem CAPTCHA intrusivo em landing pages e sites de servicos.
 
-Escopo exclusivo: fluxo de agendamento e contato, links `wa.me` / WhatsApp com mensagem contextual por servico, preservacao de rascunho de formulario no navegador, prevencao de duplo envio, fallback e retry de entrega de leads (zero lead perdido), captura e repasse de UTMs/referrer, telemetria de conversao nao-bloqueante (`sendBeacon`/async sem travar navegacao) e anti-spam invisivel (honeypot/timing/rate limit). Validacao de acessibilidade (labels/ARIA/foco) fica em `references/workers-acessibilidade.md`; textos persuasivos e prova social ficam em `references/workers-copy-e-autoridade.md`; regras de conselhos de classe ficam em `references/workers-etica-profissional-e-conselhos.md`; seguranca contra XSS/CSRF/rate limit de servidor fica em `references/workers-seguranca.md`; cookies/LGPD ficam em `references/workers-termos-e-privacidade.md`.
+**Redirecionamentos criticos:** copy persuasiva -> `workers-copy-e-autoridade.md`; regras de conselhos -> `workers-etica-profissional-e-conselhos.md`; cookies/LGPD -> `workers-termos-e-privacidade.md`.
 
 ## 1. Regras Tecnicas de Conversao, Agendamento e Leads
 

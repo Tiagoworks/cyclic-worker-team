@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver adequar um app ou site a acessibilidade WCAG 2.2 Nivel AA, corrigir navegacao por teclado e foco, validar leitores de tela e ARIA, ajustar contraste e zoom, eliminar armadilhas de arraste/autenticacao cognitiva ou auditar componentes interativos customizados.
 
-Escopo exclusivo: semantica HTML, landmarks, `<title>` e hierarquia de headings, navegacao por teclado, visibilidade e nao-obstrucao de foco (2.4.11), conteudo hover/foco (1.4.13), alvos de toque/clique >= 24x24px (2.5.8), alternativas por ponteiro unico a arraste (2.5.7), contraste, zoom 200%/400%, ARIA e live regions, simulacao de pessoa cega via leitor de tela/teclado, formularios acessiveis com `autocomplete` (1.3.5), entrada redundante (3.3.7), autenticacao acessivel (3.3.8), ajuda consistente (3.2.6) e midia com legendas/audiodescricao (1.2.5). Layout/breakpoints puros ficam em `references/workers-responsividade-total.md`; fluidez de animacoes e `prefers-reduced-motion` ficam em `references/workers-animacoes-e-microinteracoes.md`; textos de interface, `lang` e RTL ficam em `references/workers-ux-writing-e-i18n.md`; bugs funcionais nao ligados a a11y ficam em `references/workers-debug.md`; seguranca fica em `references/workers-seguranca.md`.
+**Redirecionamentos criticos:** layout/breakpoints -> `workers-responsividade-total.md`; animacoes/`prefers-reduced-motion` -> `workers-animacoes-e-microinteracoes.md`; `lang`/RTL -> `workers-ux-writing-e-i18n.md`.
 
 ## 1. Regras Tecnicas de Acessibilidade (WCAG 2.2 AA)
 

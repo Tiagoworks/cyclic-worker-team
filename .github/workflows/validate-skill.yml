@@ -1,0 +1,35 @@
+name: Validate Skill
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate skill structure and links
+        run: |
+          if [ -f scripts/validate_skill_repo.py ]; then
+            python3 scripts/validate_skill_repo.py .
+          elif [ -f .github/scripts/validate_skill_repo.py ]; then
+            python3 .github/scripts/validate_skill_repo.py .
+          else
+            echo "ERROR: validate_skill_repo.py not found in scripts/ or .github/scripts/" >&2
+            exit 1
+          fi

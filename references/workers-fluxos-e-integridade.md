@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver mapear, construir, corrigir ou auditar jornadas completas de ponta a ponta em apps web, mobile, APIs, sites ou programas desktop/CLI, garantindo transicoes fechadas da origem ao destino, tolerancia a falhas/concorrencia, zero becos sem saida e zero registros orfaos ou fantasmas.
 
-Escopo exclusivo: grafo de dependencias entre entidades, contratos ponta a ponta (UI/CLI -> API/IPC -> DB/Storage -> Terceiros -> UI/SO), maquinas de estado, idempotencia, reservas e compensacoes (Saga/Outbox), sync offline/tempo real, ciclo de vida local (instalacao/update/desinstalacao) e exclusao/revogacao em cascata sem fantasmas. Seguranca de APIs/Rules fica em `references/workers-backend.md`; privacidade/retencao legal LGPD fica em `references/workers-termos-e-privacidade.md`; bugs isolados ficam em `references/workers-debug.md`; UX copy fica em `references/workers-ux-writing-e-i18n.md`.
+**Redirecionamentos criticos:** seguranca de APIs/Rules -> `workers-backend.md`; retencao LGPD -> `workers-termos-e-privacidade.md`; bugs isolados -> `workers-debug.md`.
 
 ## 1. Regras Tecnicas de Fluxos Ponta a Ponta e Integridade
 

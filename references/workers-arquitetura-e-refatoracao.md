@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver eliminar codigo morto, remover duplicacao de logica, reduzir acoplamento entre modulos, pagar divida tecnica, reorganizar pastas para manutencao por humanos e IA, quebrar god-files ou impor guardas arquiteturais em CI.
 
-Escopo exclusivo: modularizacao (Vertical Slices e co-locacao), direcao de dependencias, eliminacao de codigo morto, consolidacao DRY/AHA sem abstracao prematura, contratos unicos entre camadas/plataformas, remocao de barrel files internos `export *` e verificacao automatizada de limites arquiteturais. Bugs funcionais pontuais ficam em `references/workers-debug.md`; layout e CSS responsivo ficam em `references/workers-responsividade-total.md`; animacoes e loaders ficam em `references/workers-animacoes-e-microinteracoes.md`; UX Writing e i18n ficam em `references/workers-ux-writing-e-i18n.md`; vulnerabilidades ficam em `references/workers-seguranca.md`; conformidade juridica fica em `references/workers-termos-e-privacidade.md`; atualizacao de pacotes fica em `references/workers-atualizacao-versoes.md`.
+**Redirecionamentos criticos:** bugs pontuais -> `workers-debug.md`; contratos de API/BaaS -> `workers-backend.md`; upgrades de dependencias -> `workers-atualizacao-versoes.md`.
 
 ## 1. Regras Tecnicas de Arquitetura, Limpeza e Manutenibilidade (Humano + IA)
 
@@ -114,7 +114,7 @@ Execute a Onda 0 em `snap_0/` e depois as Ondas 1, 2, 3A e 3B nesta ordem, promo
 
 ### Sequencia por Onda, Rollback e Passagem Final
 
-Siga a Sequencia Padrao, Onda Unica (`<= 3` arquivos), Pulo de Onda Vazia, Teto de 2 Rollbacks por onda e Teto de 2 Ondas Corretivas (`snap_final_vK/`) da Secao 3 de `SKILL.md`. Na Onda 3 e em eventual Onda Corretiva, valide 100% da matriz e das invariantes do dominio.
+Siga a Sequencia Padrao, Onda Unica (`<= 3` arquivos), Pulo de Onda Vazia, Teto de 2 Rollbacks por onda e Teto de 2 Ondas Corretivas (`snap_final_vK/`) da Secao 3 de `SKILL.md`. Na Onda 3B e em eventual Onda Corretiva, valide 100% da matriz e das invariantes do dominio.
 
 ## 6. Criterios de Conclusao do Dominio
 

@@ -1,6 +1,8 @@
 # Referencia: Pagamentos, Assinaturas e Billing
 
-Execute este fluxo sempre que a tarefa envolver arquitetura, implementacao ou auditoria de checkout, pagamentos avulsos ou recorrentes, planos e quotas/entitlements, trials sem abuso, upgrades e downgrades com proration, webhooks financeiros assinados e idempotentes, inadimplencia (dunning), estornos/chargebacks e reconciliacao financeira (Stripe, Mercado Pago, Asaas, Pagar.me, Paddle ou gateways equivalentes). Esta referencia herda integralmente as Secoes 2, 3, 4 e 5 de `SKILL.md` (escala adaptativa, pipeline de snapshots, contrapesos anti-vicio de IA e regra de parada global), especificando abaixo apenas regras, vetos, invariantes e deltas do dominio financeiro; captura de leads e funis de contato ficam em `references/workers-conversao-e-leads.md` e endurecimento geral de seguranca, auth e headers fica em `references/workers-seguranca.md`.
+Execute este fluxo exclusivamente para **auditar e endurecer em ciclos fluxos de billing, assinaturas, trials, proration, dunning e reconciliacao ja existentes** em um repositorio. Para projetar ou integrar gateways do zero, delegue para `construir-backend`.
+
+**Redirecionamentos criticos:** funis de leads -> `workers-conversao-e-leads.md`; hardening geral/auth -> `workers-seguranca.md`.
 
 ## 1. Regras Tecnicas de Billing e Monetizacao
 

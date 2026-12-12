@@ -14,11 +14,11 @@ Corrigir o sintoma onde a excecao estoura (ex.: `if (!x) return;` ou `try/catch`
 
 ## 2. Dimensionamento da Equipe e Regra de Parada
 
-- **Objetivo Refinado e Baseline (Ciclo 1):** antes de despachar os Cacadores, o Explorador/Mapeador propoe e o orquestrador congela o `objetivo_refinado` (`escopo_in`, `escopo_out`, `invariantes`, `metricas_alvo`, `criterio_binario_pronto`) no topo do `ledger.md`, e o Oraculo/Verificador executa `snap_0/` gerando `baseline_onda0.md`.
+- **Objetivo Refinado e Baseline (Ciclo 1):** antes de despachar os Cacadores, instrua o Explorador/Mapeador a propor e congele o `objetivo_refinado` (`escopo_in`, `escopo_out`, `invariantes`, `metricas_alvo`, `criterio_binario_pronto`) no topo do `ledger.md`; em seguida, execute o Oraculo/Verificador em `snap_0/` gerando `baseline_onda0.md`.
 - **Padrao para projetos medios/grandes:** 8 Cacadores (somente leitura) + Questionador de Hipoteses (somente leitura) + 2 Corretores (escrita em arquivos disjuntos) + Oraculo/Gatekeeper + Advogado do Diabo Pos-Edicao (auditoria imparcial).
-- **Padrao para modulo pequeno ou bug unico:** reduza proporcionalmente (minimo 1 Explorador + 1 Questionador de Hipoteses + 1 Oraculo + 1 Corretor + 1 Advogado do Diabo Pos-Edicao), mantendo a separacao estrita entre quem investiga, quem formula a pergunta diagnostica, quem trava o teste, quem edita o codigo e quem audita o diff.
-- **Questionador de Hipoteses (somente leitura):** atua antes do MRE e de qualquer patch, formulando perguntas diagnosticas binarias de causa-efeito, inclusive obvias e fundamentais de senso comum (ex.: "Ao apagar a conta, o historico e excluido?"), cuja resposta no codigo ou no runtime define objetivamente se o bug existe ou nao.
-- **Meta de parada (`M`):** `40` ciclos limpos consecutivos (`40/40`) em projetos medios/grandes, ou `3` a `5` ciclos limpos em modulo pequeno/bug unico (ou ordem explicita do usuario). Qualquer bug novo verificado zera o contador.
+- **Padrao para modulo critico isolado:** reduza proporcionalmente (minimo 1 Explorador + 1 Questionador de Hipoteses + 1 Oraculo + 1 Corretor + 1 Advogado do Diabo Pos-Edicao), mantendo a separacao estrita entre quem investiga, quem formula a pergunta diagnostica, quem trava o teste, quem edita o codigo e quem audita o diff.
+- **Questionador de Hipoteses (somente leitura):** atue antes do MRE e de qualquer patch, formulando perguntas diagnosticas binarias de causa-efeito, inclusive obvias e fundamentais de senso comum (ex.: "Ao apagar a conta, o historico e excluido?"), cuja resposta no codigo ou no runtime defina objetivamente se o bug existe ou nao.
+- **Meta de parada (`M`):** `40` ciclos limpos consecutivos (`40/40`) em projetos medios/grandes, ou `3` a `5` ciclos limpos em modulo critico isolado (ou ordem explicita do usuario). Qualquer bug novo verificado zera o contador.
 - **Limiar da regra adaptativa:** `< 10` bugs novos verificados no ciclo.
 
 ### Contrato de Saida dos Cacadores
@@ -96,15 +96,15 @@ Antes de promover `work_fix/` (derivado de `snap_{N-1}/`) para `snap_N/`, execut
    - Logs temporarios residuais de Debug Mode.
 
    ```bash
-   # Exemplo de verificacao de Diff Gate (adaptar para diff -ruN se nao houver git)
+   # Exemplo de verificacao de Diff Gate entre diretorios de snapshot isolados (adaptar para diff -ruN se nao houver git)
    # Comparar estado pos-Camada 3 (apos Oraculo travar os testes) contra work_fix
-   git diff --name-only work_fix_oracle..work_fix | grep -E '(test|spec)\.' && exit 2
-   git diff -U0 snap_{N-1}..work_fix | grep -E '^\+.*(@ts-ignore|@ts-nocheck|eslint-disable|\.skip\(|xit\(|pytest\.mark\.skip|except\s*:\s*$|except\s+Exception.*pass|catch\s*\([^)]*\)\s*\{\s*\}|DEBUG_TEMP|__DEBUG_PROBE__)' && exit 2
+   (git diff --no-index --name-only work_fix_oracle work_fix || true) | grep -E '((^|/)test_[^/]+\.py|_test\.go|(test|spec)\.)' && exit 2
+   (git diff --no-index -U0 snap_{N-1} work_fix || true) | grep -E '^\+.*(@ts-ignore|@ts-nocheck|eslint-disable|\.skip\(|xit\(|pytest\.mark\.skip|except[[:space:]]*:[[:space:]]*$|except[[:space:]]+Exception.*pass|catch[[:space:]]*\([^)]*\)[[:space:]]*\{[[:space:]]*\}|DEBUG_TEMP|__DEBUG_PROBE__)' && exit 2
    ```
 
 2. **Suite completa:** build, typecheck, lint e todos os testes 100% verdes.
 3. **Mutation Testing no diff:** rode Stryker (JS/TS), Mutmut (Python) ou Gremlins (Go) nas linhas alteradas quando disponivel, garantindo que mutantes sejam mortos pelas assercoes.
-4. **Auditoria Imparcial Pos-Edicao (`SKILL.md` Secao 4):** o Advogado do Diabo Pos-Edicao avalia o diff fatiado (`snap_{N-1}` vs `work_fix`) e logs brutos sem ler justificativas dos Corretores, partindo de `VETADO` e exigindo 3 ataques concretos antes de `APROVADO`.
+4. **Auditoria Imparcial Pos-Edicao (`SKILL.md` Secao 4):** audite como Advogado do Diabo Pos-Edicao apenas o diff fatiado (`snap_{N-1}` vs `work_fix`) e logs brutos sem ler justificativas dos Corretores, partindo de `VETADO` e exigindo 3 ataques concretos antes de emitir `APROVADO`.
 5. **Segunda opiniao Cross-Model opcional para cacadores ("add, don't overrule"):** ao usar um segundo modelo como cacador extra para ampliar recall na Camada 1/2, some novos bugs reais encontrados sem revogar achados verificados nem o poder de veto do Advogado do Diabo Pos-Edicao.
 
 ### Camada 6 - Producao, Observabilidade e AI SRE

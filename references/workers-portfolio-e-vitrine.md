@@ -2,7 +2,7 @@
 
 Execute este fluxo sempre que a tarefa envolver estruturar ou otimizar galerias visuais, portfolios de trabalhos, casos de projetos ou comparadores visuais ("antes e depois") em landing pages de profissionais (arquitetos, designers, fotografos, dentistas, engenheiros, etc.), garantindo carregamento leve em redes moveis, fidelidade de proporcao e interacao acessivel.
 
-Escopo exclusivo: otimizacao de imagens de vitrine (`srcset`/`sizes`, AVIF/WebP com fallback, `aspect-ratio` fixo e `object-position` calibrado contra distorcao, corte de rostos e CLS), carregamento progressivo/paginacao leve em 4G sem baixar dezenas de megabytes no load inicial, filtros por especialidade sincronizados via URL, lightbox/modal acessivel com zoom mobile e comparador "antes e depois" acessivel por teclado e ponteiro unico (apenas quando permitido pelo conselho profissional). Regras de permissao/vedacao de "antes e depois" por conselho ficam em `references/workers-etica-profissional-e-conselhos.md`; acessibilidade geral fica em `references/workers-acessibilidade.md`; responsividade pura fica em `references/workers-responsividade-total.md`; animacoes ficam em `references/workers-animacoes-e-microinteracoes.md`; SEO de imagens fica em `references/workers-seo.md`.
+**Redirecionamentos criticos:** vedacao de "antes e depois" por conselho -> `workers-etica-profissional-e-conselhos.md`; acessibilidade geral -> `workers-acessibilidade.md`; SEO de imagens -> `workers-seo.md`.
 
 ## 1. Regras Tecnicas de Portfolio e Vitrine
 
