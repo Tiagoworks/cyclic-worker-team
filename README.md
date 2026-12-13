@@ -31,7 +31,7 @@ Quando o mesmo agente investiga, planeja, edita e "confirma" que tudo funcionou,
 
 ## Quando não usar
 
-Para construir um backend ou gateway de pagamento do zero, use `construir-backend`. Para edições pontuais de um passo, geração visual simples, ideação aberta ou perguntas rápidas, use execução direta.
+Para construir um backend ou gateway de pagamento do zero, use `construir-backend-e-apis`. Para edições pontuais de um passo, geração visual simples, ideação aberta ou perguntas rápidas, use execução direta.
 
 ## Estrutura da skill
 
