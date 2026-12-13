@@ -1,8 +1,8 @@
 # Referencia: Backend, APIs e BaaS (Firebase, Supabase e Servidores)
 
-Execute este fluxo exclusivamente para **auditar, corrigir e endurecer em ciclos um backend ja existente** (APIs REST/GraphQL/RPC, Cloud Functions, Firebase ou Supabase/PostgreSQL) dentro de uma revisao multi-agente de repositorio. Para projetar, construir ou integrar backends/APIs/BaaS do zero ou operar paineis via MCP/CLI, delegue para `construir-backend`.
+Execute este fluxo exclusivamente para **auditar, corrigir e endurecer em ciclos um backend ja existente** (APIs REST/GraphQL/RPC, Cloud Functions, Firebase ou Supabase/PostgreSQL) dentro de uma revisao multi-agente de repositorio. Para projetar, construir ou integrar backends/APIs/BaaS do zero ou operar paineis via MCP/CLI, delegue para `construir-backend-e-apis`.
 
-**Redirecionamentos criticos:** hardening web/headers/XSS -> `workers-seguranca.md`; queries/custos/filas -> `workers-performance-e-dados.md`; construir backend do zero -> `construir-backend`.
+**Redirecionamentos criticos:** hardening web/headers/XSS -> `workers-seguranca.md`; queries/custos/filas -> `workers-performance-e-dados.md`; construir backend do zero -> `construir-backend-e-apis`.
 
 ## 1. Regras Tecnicas de Backend Seguro e Estruturado
 

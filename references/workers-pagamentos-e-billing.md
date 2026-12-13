@@ -1,6 +1,6 @@
 # Referencia: Pagamentos, Assinaturas e Billing
 
-Execute este fluxo exclusivamente para **auditar e endurecer em ciclos fluxos de billing, assinaturas, trials, proration, dunning e reconciliacao ja existentes** em um repositorio. Para projetar ou integrar gateways do zero, delegue para `construir-backend`.
+Execute este fluxo exclusivamente para **auditar e endurecer em ciclos fluxos de billing, assinaturas, trials, proration, dunning e reconciliacao ja existentes** em um repositorio. Para projetar ou integrar gateways do zero, delegue para `construir-backend-e-apis`.
 
 **Redirecionamentos criticos:** funis de leads -> `workers-conversao-e-leads.md`; hardening geral/auth -> `workers-seguranca.md`.
 
